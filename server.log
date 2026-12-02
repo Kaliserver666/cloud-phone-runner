@@ -1,0 +1,52 @@
+17:43:38 phone_server v10 starting, port 8080 source pref auto
+17:43:38 screen size {'pw': 1080, 'ph': 2340}
+17:43:38 scrcpy cmd: shell CLASSPATH=/data/local/tmp/scrcpy-server.jar app_process / com.genymobile.scrcpy.Server 3.3.4 log_level=info tunnel_forward=true audio=false control=true raw_stream=true cleanup=false stay_awake=false power_off_on_close=false max_size=640 video_bit_rate=400000 max_fps=15 video_codec=h264 video_codec_options=i-frame-interval:int=2,profile:int=1,level:int=512,bitrate-mode:int=2
+17:43:43 scrcpy failed: scrcpy server exited rc=0
+17:43:43 screenrecord cmd: exec-out screenrecord --output-format=h264 --size=296x640 --bit-rate=400000 --time-limit=170 -
+17:44:03 ws client connected, clients=1
+17:44:51 quality low -> med (auto up after 45s stable)
+17:44:51 screenrecord ended, bytes=203096 
+17:44:51 scrcpy cmd: shell CLASSPATH=/data/local/tmp/scrcpy-server.jar app_process / com.genymobile.scrcpy.Server 3.3.4 log_level=info tunnel_forward=true audio=false control=true raw_stream=true cleanup=false stay_awake=false power_off_on_close=false max_size=800 video_bit_rate=900000 max_fps=20 video_codec=h264 video_codec_options=i-frame-interval:int=1,profile:int=1,level:int=512
+17:44:54 scrcpy video connected
+17:44:57 preset: auto (level now med)
+17:45:43 quality med -> high (auto up after 45s stable)
+17:45:43 scrcpy cmd: shell CLASSPATH=/data/local/tmp/scrcpy-server.jar app_process / com.genymobile.scrcpy.Server 3.3.4 log_level=info tunnel_forward=true audio=false control=true raw_stream=true cleanup=false stay_awake=false power_off_on_close=false max_size=1024 video_bit_rate=2500000 max_fps=30 video_codec=h264 video_codec_options=i-frame-interval:int=1,profile:int=1,level:int=512
+17:45:46 scrcpy video connected
+17:47:17 quality high -> med (auto down, qdelay=1.130338711581716 dropped=False)
+17:47:17 scrcpy cmd: shell CLASSPATH=/data/local/tmp/scrcpy-server.jar app_process / com.genymobile.scrcpy.Server 3.3.4 log_level=info tunnel_forward=true audio=false control=true raw_stream=true cleanup=false stay_awake=false power_off_on_close=false max_size=800 video_bit_rate=900000 max_fps=20 video_codec=h264 video_codec_options=i-frame-interval:int=1,profile:int=1,level:int=512
+17:47:18 scrcpy video connected
+17:48:02 quality med -> high (auto up after 45s stable)
+17:48:02 scrcpy cmd: shell CLASSPATH=/data/local/tmp/scrcpy-server.jar app_process / com.genymobile.scrcpy.Server 3.3.4 log_level=info tunnel_forward=true audio=false control=true raw_stream=true cleanup=false stay_awake=false power_off_on_close=false max_size=1024 video_bit_rate=2500000 max_fps=30 video_codec=h264 video_codec_options=i-frame-interval:int=1,profile:int=1,level:int=512
+17:48:03 scrcpy video connected
+17:49:28 ws client left
+17:49:30 ws client connected, clients=1
+17:49:44 quality high -> low (manual)
+17:49:44 scrcpy cmd: shell CLASSPATH=/data/local/tmp/scrcpy-server.jar app_process / com.genymobile.scrcpy.Server 3.3.4 log_level=info tunnel_forward=true audio=false control=true raw_stream=true cleanup=false stay_awake=false power_off_on_close=false max_size=640 video_bit_rate=400000 max_fps=15 video_codec=h264 video_codec_options=i-frame-interval:int=2,profile:int=1,level:int=512,bitrate-mode:int=2
+17:49:45 scrcpy video connected
+17:51:20 ws client left
+17:51:22 ws client connected, clients=1
+17:54:32 ws client left
+17:54:32 polling capture started
+17:54:52 polling capture stopped (idle)
+17:55:53 ws client connected, clients=1
+17:58:17 open_app settings Starting: Intent { act=android.settings.SETTINGS }
+18:01:46 ws client left
+18:01:48 ws client connected, clients=1
+18:02:00 ws client left
+18:02:04 stop requested
+18:02:14 scrcpy cmd: shell CLASSPATH=/data/local/tmp/scrcpy-server.jar app_process / com.genymobile.scrcpy.Server 3.3.4 log_level=info tunnel_forward=true audio=false control=true raw_stream=true cleanup=false stay_awake=false power_off_on_close=false max_size=640 video_bit_rate=400000 max_fps=15 video_codec=h264 video_codec_options=i-frame-interval:int=2,profile:int=1,level:int=512,bitrate-mode:int=2
+18:02:14 scrcpy failed: scrcpy server exited rc=1
+18:02:14 screenrecord cmd: exec-out screenrecord --output-format=h264 --size=296x640 --bit-rate=400000 --time-limit=170 -
+18:02:14 screenrecord ended, bytes=0 
+18:02:14 screenrecord ended quickly, failures: 1
+18:02:15 scrcpy cmd: shell CLASSPATH=/data/local/tmp/scrcpy-server.jar app_process / com.genymobile.scrcpy.Server 3.3.4 log_level=info tunnel_forward=true audio=false control=true raw_stream=true cleanup=false stay_awake=false power_off_on_close=false max_size=640 video_bit_rate=400000 max_fps=15 video_codec=h264 video_codec_options=i-frame-interval:int=2,profile:int=1,level:int=512,bitrate-mode:int=2
+18:02:15 scrcpy failed: scrcpy server exited rc=1
+18:02:15 screenrecord cmd: exec-out screenrecord --output-format=h264 --size=296x640 --bit-rate=400000 --time-limit=170 -
+18:02:15 screenrecord ended, bytes=0 error: device offline
+18:02:15 screenrecord ended quickly, failures: 2
+18:02:16 scrcpy cmd: shell CLASSPATH=/data/local/tmp/scrcpy-server.jar app_process / com.genymobile.scrcpy.Server 3.3.4 log_level=info tunnel_forward=true audio=false control=true raw_stream=true cleanup=false stay_awake=false power_off_on_close=false max_size=640 video_bit_rate=400000 max_fps=15 video_codec=h264 video_codec_options=i-frame-interval:int=2,profile:int=1,level:int=512,bitrate-mode:int=2
+18:02:16 scrcpy failed: scrcpy server exited rc=1
+18:02:16 screenrecord cmd: exec-out screenrecord --output-format=h264 --size=296x640 --bit-rate=400000 --time-limit=170 -
+18:02:16 screenrecord ended, bytes=0 error: device offline
+18:02:16 screenrecord ended quickly, failures: 3
+18:02:16 all H.264 sources failed, giving up (polling fallback stays available)

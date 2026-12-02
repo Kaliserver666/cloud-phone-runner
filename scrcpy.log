@@ -1,0 +1,10 @@
+[server] INFO: Device: [Google] google sdk_gphone64_x86_64 (Android 16)
+[server] INFO: Device: [Google] google sdk_gphone64_x86_64 (Android 16)
+[server] INFO: Device: [Google] google sdk_gphone64_x86_64 (Android 16)
+[server] INFO: Device: [Google] google sdk_gphone64_x86_64 (Android 16)
+[server] INFO: Device: [Google] google sdk_gphone64_x86_64 (Android 16)
+[server] INFO: Device: [Google] google sdk_gphone64_x86_64 (Android 16)
+[server] ERROR: Capture/encoding error: java.lang.IllegalStateException: 
+adb: device 'emulator-5554' not found
+adb: device offline
+adb: device offline

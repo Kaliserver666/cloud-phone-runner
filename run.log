@@ -1,0 +1,31 @@
+run.sh started Wed Dec  2 17:43:34 UTC 2026
+=== device diagnostics ===
+google/sdk_gphone64_x86_64/emu64xa:16/BE2A.250530.026.D1/13818094:user/release-keys
+36
+x86_64
+package:com.google.android.apps.nexuslauncher
+package:com.android.settings
+package:com.android.settings.auto_generated_rro_product__
+package:com.android.vending
+package:com.google.android.gms
+package:com.google.android.gms.supervision
+package:com.android.virtualization.terminal
+priority=1 preferredOrder=0 match=0x108000 specificIndex=-1 isDefault=true
+com.android.settings/.homepage.SettingsHomepageActivity
+priority=0 preferredOrder=0 match=0x108000 specificIndex=-1 isDefault=true
+com.android.vending/.AssetBrowserActivity
+Physical size: 1080x2340
+Package com.android.settings new state: enabled
+Package com.android.vending new state: enabled
+-rw-r--r-- 1 runner runner 90980 Dec  2 17:41 /tmp/scrcpy-server.jar
+status: {"source": "screenrecord", "err": "", "frames": 2, "bytes": 3608, "idle": 0.2, "clients": 0, "control": false, "level": "low", "auto": true, "qdelay": null, "screen": [1080, 2340], "log": "17:43:38 phone_server v10 starting, port 8080 source pref auto\n17:43:38 screen size {'pw': 1080, 'ph': 2340}\n
+[server] INFO: Device: [Google] google sdk_gphone64_x86_64 (Android 16)
+17:43:38 phone_server v10 starting, port 8080 source pref auto
+17:43:38 screen size {'pw': 1080, 'ph': 2340}
+17:43:38 scrcpy cmd: shell CLASSPATH=/data/local/tmp/scrcpy-server.jar app_process / com.genymobile.scrcpy.Server 3.3.4 log_level=info tunnel_forward=true audio=false control=true raw_stream=true cleanup=false stay_awake=false power_off_on_close=false max_size=640 video_bit_rate=400000 max_fps=15 video_codec=h264 video_codec_options=i-frame-interval:int=2,profile:int=1,level:int=512,bitrate-mode:int=2
+17:43:43 scrcpy failed: scrcpy server exited rc=0
+17:43:43 screenrecord cmd: exec-out screenrecord --output-format=h264 --size=296x640 --bit-rate=400000 --time-limit=170 -
+stop requested by the app
+6208 -rw------- 1 runner runner 6356992 Dec  2 17:42 /home/runner/.android/avd/test.avd/userdata-qemu.img
+encrypted size: 0 MB in 1 part(s)
+Saved 0 MB (Android 36).
